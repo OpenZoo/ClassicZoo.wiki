@@ -19,12 +19,19 @@ Current major, user-visible changes include:
 
 ### ChocomintZoo
 
-The goal of ChocomintZoo is to make the engine more consistent and capable. At this time, this mostly involves:
+The goal of ChocomintZoo is to make the engine more consistent and capable. The boundary here is not world compatibility (though we're not going to go out of our way to break it), but world *format* compatibility - this allows usage of the wide ecosystem of external ZZT tools and editors. At this time, this mostly involves:
 
 * bugfixes which make the behaviour more consistent (see features/bugfixes-invasive),
 * lifting arbitrary limitations (board size, board count, maximum stat count) to the maximum allowed by the world format.
 
 In addition, it also includes all of the changes in ChocolateZoo.
+
+### Potential other forks
+
+Some additional forks have been considered, but either haven't yet been started or don't see a strong enough use-case.
+
+* VanillaZoo - ZZT 3.2 with optimizations only.
+* ChocolateZoo/pc98 - port for the NEC PC-98 platform; a vanilla ZZT 3.2 port [already exists](https://github.com/asiekierka/zzt-pc98), if limited; it'd be a matter of porting it over to this GitHub.
 
 ## New build system
 
